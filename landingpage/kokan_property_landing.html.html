@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>कोकण प्रॉपर्टी महोत्सव २०२५</title>
+
+  <!-- Fancy Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      margin:0; padding:0; 
+      background-color:#fff8f0; 
+      color:#333;
+    }
+
+    /* Header Logos */
+    header {
+      position:relative;
+      background:#fff;
+      padding:15px 0;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+
+    header img {
+      display:block;
+    }
+
+    header img.left-logo, header img.right-logo {
+      max-width:120px;
+      height:auto;
+      flex:1;
+    }
+
+    header img.center-logo {
+      max-width:160px;
+      height:auto;
+      margin:0 auto;
+      order:1; /* center on mobile */
+    }
+
+    /* Hero Image */
+    .hero {
+      position: relative;
+      margin-top:10px;
+    }
+
+    .hero img {
+      width:95%;
+      max-width:1000px;
+      height:auto;
+      object-fit:cover;
+      border-radius:10px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.15);
+      display:block;
+      margin:10px auto;
+    }
+
+    /* Hero Title below image */
+    .hero-title {
+      font-family: 'Cinzel', serif;
+      color:#d35400;
+      font-size:28px;
+      text-align:center;
+      margin:12px 0 20px 0;
+    }
+
+    /* Content */
+    .content {
+      max-width:900px; 
+      margin:18px auto; 
+      text-align:center; 
+      padding:0 18px;
+    }
+
+    .highlight{
+      font-size:18px; 
+      font-weight:700; 
+      color:#e67e22;
+    }
+
+    /* WhatsApp Call Buttons */
+    .call-buttons {
+      display:flex;
+      justify-content:center;
+      gap:12px;
+      margin-top:10px;
+      flex-wrap:wrap;
+    }
+
+    .whatsapp-btn {
+      display:inline-block;
+      background:#e67e22; /* Orange color */
+      color:#fff;
+      padding:10px 16px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:700;
+      font-size:15px;
+      transition: transform 0.2s;
+    }
+
+    .whatsapp-btn:hover {
+      transform:scale(1.05);
+    }
+
+    /* Booking Card */
+    .booking-card{
+      background:#fff8f0; 
+      border-radius:10px; 
+      box-shadow:0 6px 20px rgba(0,0,0,0.08); 
+      padding:18px; 
+      margin:18px auto; 
+      max-width:740px; 
+      text-align:left;
+    }
+
+    form label{
+      display:block; 
+      margin:10px 0 6px; 
+      font-weight:600;
+    }
+
+    form input{
+      width:100%; 
+      padding:10px; 
+      border:1px solid #ddd; 
+      border-radius:6px; 
+      font-size:15px;
+    }
+
+    .cta{
+      display:inline-block; 
+      margin:14px 8px; 
+      padding:14px 20px; 
+      background:#e67e22; 
+      color:#fff; 
+      text-decoration:none; 
+      border-radius:8px;
+    }
+
+    .notes{
+      font-size:14px; 
+      color:#555; 
+      margin-top:8px;
+    }
+
+    footer{
+      background:#222; 
+      color:#fff; 
+      text-align:center; 
+      padding:18px; 
+      margin-top:20px;
+    }
+
+    .whatsapp-float{
+      position:fixed; 
+      right:18px; 
+      bottom:18px; 
+      z-index:1000;
+    }
+
+    .whatsapp-float a{
+      display:inline-block; 
+      background:#25D366; 
+      color:#fff; 
+      padding:14px 16px; 
+      border-radius:50px; 
+      text-decoration:none; 
+      font-weight:700;
+    }
+
+    /* Mobile Responsive */
+    @media screen and (max-width:768px){
+      header {
+        flex-direction:column;
+        align-items:center;
+        padding:10px 0;
+      }
+      header img.left-logo, header img.right-logo {
+        max-width:100px;
+        margin:5px;
+      }
+      header img.center-logo {
+        max-width:140px;
+        order:0;
+        margin:10px 0;
+      }
+      .hero img {
+        width:90%;
+      }
+      .hero-title {
+        font-size:24px;
+      }
+      .highlight{
+        font-size:16px;
+      }
+      .whatsapp-btn{
+        font-size:14px;
+        padding:8px 12px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header with Left, Center, Right Logos -->
+  <header>
+    <img src="images/kokan-logo.jpg" alt="कोकणवंत ध्वज लोगो" class="left-logo">
+    <img src="images/center-logo.jpg" alt="Center Logo" class="center-logo">
+    <img src="images/gadre-logo.png" alt="Gadre Signature Properties" class="right-logo">
+  </header>
+
+  <!-- Hero Banner with Title below logos -->
+  <main class="hero">
+    <img src="images/banner.jpg" alt="कोकण प्रॉपर्टी महोत्सव">
+    <h1 class="hero-title">कोकण प्रॉपर्टी महोत्सव २०२५</h1>
+  </main>
+
+  <!-- Content Section -->
+  <section class="content">
+    <p><strong>२ ऑक्टोबर ते १२ ऑक्टोबर</strong> — विश्वासाचं नाव <strong>गद्रे सिग्नेचर प्रॉपर्टीज</strong></p>
+    <p class="highlight">फक्त ₹५०,००० भरून बुक करा तुमचं हक्काचं कोकणातलं घर — मिळवा ₹४,००,००० पर्यंत डिस्काउंट!</p>
+
+    <p style="margin-top:10px"><strong>अधिक माहितीसाठी कॉल करा / WhatsApp करा:</strong></p>
+    
+    <div class="call-buttons">
+      <a href="https://wa.me/919833947539?text=मला%20कोकण%20प्रॉपर्टी%20बद्दल%20अधिक%20माहिती%20हवी%20आहे" class="whatsapp-btn">9833947539</a>
+      <a href="https://wa.me/919423004197?text=मला%20कोकण%20प्रॉपर्टी%20बद्दल%20अधिक%20माहिती%20हवी%20आहे" class="whatsapp-btn">9423004197</a>
+      <a href="https://wa.me/919820594094?text=मला%20कोकण%20प्रॉपर्टी%20बद्दल%20अधिक%20माहिती%20हवी%20आहे" class="whatsapp-btn">9820594094</a>
+    </div>
+
+    <p><strong>पत्ता:</strong><br>512/513 Swaroop Aditya Avenue, Marol Pipeline Road, JB Nagar, Andheri East, Mumbai 99</p>
+
+    <h3>ही संधी फक्त ११ दिवसांसाठी!</h3>
+  </section>
+
+  <!-- Minimal Booking Form -->
+  <div class="booking-card">
+    <h2>बुकिंग फॉर्म</h2>
+    <p>खालील फॉर्म भरून आम्हाला तुमचा डेटा पाठवा — आम्ही लवकरच तुमच्याशी संपर्क करु.</p>
+
+    <form id="bookingForm" onsubmit="handleSubmit(event)">
+      <label for="name">नाव</label>
+      <input type="text" id="name" name="name" required placeholder="तुमचं पूर्ण नाव">
+
+      <label for="phone">फोन नंबर</label>
+      <input type="tel" id="phone" name="phone" required placeholder="उदा. 9833947539">
+
+      <label for="email">ई-मेल (ऐच्छिक)</label>
+      <input type="email" id="email" name="email" placeholder="तुमचा ई-मेल">
+
+      <label for="address">पत्ता</label>
+      <input type="text" id="address" name="address" placeholder="तुमचा पत्ता">
+
+      <div style="margin-top:12px; display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+        <button type="submit" class="cta">बुक करणे (ई-मेल पाठवा)</button>
+        <a href="tel:9833947539" class="cta" style="background:#34495e">कॉल करा</a>
+      </div>
+
+      <p class="notes">फॉर्म सबमिट केल्यास तुमच्या ई‑मेल क्लायंटमध्ये एक ई‑मेल तयार होईल.</p>
+    </form>
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <div class="whatsapp-float">
+    <a href="https://wa.me/919833947539?text=मला%20कोकण%20प्रॉपर्टी%20बुक%20करायची%20आहे">WhatsApp</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Gadre Signature Properties. सर्व हक्क राखीव. | संपर्क: 9833947539 / 9423004197 / 9820594094
+  </footer>
+
+  <!-- Form Submit Script -->
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = encodeURIComponent(document.getElementById('name').value);
+      const phone = encodeURIComponent(document.getElementById('phone').value);
+      const email = encodeURIComponent(document.getElementById('email').value || 'NA');
+      const address = encodeURIComponent(document.getElementById('address').value || 'NA');
+
+      const subject = encodeURIComponent('कोकण प्रॉपर्टी बुकिंग - ' + name);
+      const body = encodeURIComponent('नाव: ')+name+encodeURIComponent('\n')+
+                   encodeURIComponent('फोन: ')+phone+encodeURIComponent('\n')+
+                   encodeURIComponent('ईमेल: ')+email+encodeURIComponent('\n')+
+                   encodeURIComponent('पत्ता: ')+address;
+
+      // Submit email to contact@kokanvant.com
+      window.location.href = 'mailto:contact@kokanvant.com?subject=' + subject + '&body=' + body;
+    }
+  </script>
+
+</body>
+</html>

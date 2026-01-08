@@ -1,0 +1,29 @@
+[10-Jun-2025 09:11:11 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Tue, 10 J...', '<p><strong>Name...')
+#2 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home4/avishfcn/kokanvant.com/contact.php(63): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php on line 2212
+[10-Jun-2025 10:09:09 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Tue, 10 J...', '<p><strong>Name...')
+#2 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home4/avishfcn/kokanvant.com/contact.php(63): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php on line 2212
+[28-Jun-2025 14:46:34 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Sat, 28 J...', '<p><strong>Name...')
+#2 /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home4/avishfcn/kokanvant.com/contact.php(63): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home4/avishfcn/kokanvant.com/PHPMailer/src/PHPMailer.php on line 2212
+[28-Jun-2025 15:04:40 UTC] PHP Parse error:  Unclosed '{' on line 9 in /home4/avishfcn/kokanvant.com/contact.php on line 60
+[28-Jun-2025 15:16:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/avishfcn/kokanvant.com/PHPMailer/src/SMTP.php:288) in /home4/avishfcn/kokanvant.com/contact.php on line 53
+[28-Jun-2025 15:18:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/avishfcn/kokanvant.com/PHPMailer/src/SMTP.php:288) in /home4/avishfcn/kokanvant.com/contact.php on line 53
+[28-Jun-2025 15:19:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/avishfcn/kokanvant.com/PHPMailer/src/SMTP.php:288) in /home4/avishfcn/kokanvant.com/contact.php on line 53
+[28-Jun-2025 15:19:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/avishfcn/kokanvant.com/PHPMailer/src/SMTP.php:288) in /home4/avishfcn/kokanvant.com/contact.php on line 53
